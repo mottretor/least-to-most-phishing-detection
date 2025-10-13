@@ -43,8 +43,6 @@ with open(FILE_NAME, 'w', encoding="utf-8") as csvfile:
         Likeliness of phishing: whole number percentage of how likely the URL is a phishing link (no other text is to be provided)
         
         Ensure a response is written every time
-
-        Sub-question: What is the domain, who is the domain owner and are they reputable?
         """
         
         count = 0
