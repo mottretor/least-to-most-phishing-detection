@@ -16,7 +16,7 @@ likely_syn = ["likely-ness", "likelihood", "likelyhood", "likelyness", "likeline
 subq_syn = ["sub-question", "sub question", "subquestion"]
 fieldnames = ['index', 'url', 'iterations', 'prediction', 'label', 'response']
 
-with open(data_sets[j], modhe='r', encoding="utf-8") as csv_file:
+with open(DATASET, modhe='r', encoding="utf-8") as csv_file:
     csv_reader = csv.DictReader(csv_file)
     data_list = []
     for row in csv_reader:
