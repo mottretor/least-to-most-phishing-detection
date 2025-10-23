@@ -14,7 +14,7 @@ likely_syn = ["likely-ness", "likelihood", "likelyhood", "likelyness", "likeline
 subq_syn = ["sub-question", "sub question", "subquestion"]
 fieldnames = ['index', 'url', 'iterations', 'prediction', 'label', 'response']
 
-with open(data_sets[j], mode='r', encoding="utf-8") as csv_file:
+with open(DATASET, mode='r', encoding="utf-8") as csv_file:
     csv_reader = csv.DictReader(csv_file)
     data_list = []
     for row in csv_reader:
@@ -28,7 +28,7 @@ client = OpenAI(api_key=secret_key)
 if "-s" in sys.argv:
     shuffle(data_list)
 
-with open(file_names[j], 'w', encoding="utf-8") as csvfile:
+with open(FILE_NAME, 'w', encoding="utf-8") as csvfile:
     writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
     writer.writeheader()
 
