@@ -25,6 +25,11 @@ os.environ["GEMINI_API_KEY"] = "Insert key here"
 
 ## Usage
 
+Set the desired csv dataset in the global variables file. Note that the the url is should be found in a "url" field.
+```python
+DATASET = 'set dataset here'
+```
+
 ```bash
 python3 ollama.py
 python3 gpt.py
@@ -39,4 +44,11 @@ python3 ollama.py 1000
 To shuffle data, provide -s flag after desired number.
 ```bash
 python3 ollama.py 1000 -s
+```
+
+## Customisation
+Answer sensitivity can be set in the global variables file:
+```python
+LOWER_SENSE = 10
+UPPER_SENSE = 90
 ```
